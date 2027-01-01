@@ -1,0 +1,28 @@
+{
+  "id": "demo-001",
+  "fields": {
+    "category": "Dzieci > Ubrania",
+    "condition": "very_good",
+    "size": "62–68"
+  },
+  "listing": {
+    "title": "Przykład: kombinezon dziecięcy 62–68",
+    "description": "Fikcyjna karta demonstracyjna, nie jest ofertą sprzedaży. Grafika syntetyczna, nie zdjęcie produktu."
+  },
+  "price_pln": 45,
+  "minimum_pln": null,
+  "cost_pln": null,
+  "profit_pln": null,
+  "research": {
+    "rationale": "Synthetic example only; no real comparable claims.",
+    "links": []
+  },
+  "photos": [
+    "demo.png"
+  ],
+  "shipping": "Sprawdź wymiary zapakowanej paczki.",
+  "questions": [
+    "Potwierdź stan i rzeczywisty rozmiar."
+  ],
+  "revision": 1
+}
