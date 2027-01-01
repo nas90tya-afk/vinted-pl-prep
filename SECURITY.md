@@ -1,0 +1,4 @@
+# Security and privacy
+This package has no network operations in its renderer, no marketplace credentials or automation. The generated review page is a private local artifact; inspect before sharing. Inputs are untrusted; paths outside the batch are not displayed as images. Report issues through the repository's normal issue channel after removing personal data, tokens, private filenames, and photos. Do not include real buyer messages or account details in bug reports.
+
+The renderer creates new review files exclusively and never overwrites existing files. Input validation rejects unsupported types. Use only a trusted, explicitly selected local batch; do not run against concurrently modified or shared folders. The output and copied originals can contain private information (including EXIF/GPS). Keep real data outside the repository. This skill does not automate Vinted; check current official platform rules.

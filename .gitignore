@@ -1,0 +1,21 @@
+# Allow only the intentionally public source tree. Store real batches elsewhere.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SECURITY.md
+!/SKILL.md
+!/CHANGELOG.md
+!/references/
+!/references/*.md
+!/scripts/
+!/scripts/review_page.py
+!/tests/
+!/tests/test_review_page.py
+!/examples/
+!/examples/demo-batch/
+!/examples/demo-batch/item-001/
+!/examples/demo-batch/item-001/item.json
+!/examples/demo-batch/item-001/demo.png
+!/docs/
+!/docs/demo-preview.png
