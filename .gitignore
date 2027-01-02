@@ -6,6 +6,11 @@
 !/SECURITY.md
 !/SKILL.md
 !/CHANGELOG.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/test.yml
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.md
 !/references/
 !/references/*.md
 !/scripts/
@@ -17,5 +22,8 @@
 !/examples/demo-batch/item-001/
 !/examples/demo-batch/item-001/item.json
 !/examples/demo-batch/item-001/demo.png
+!/examples/demo-batch/item-002/
+!/examples/demo-batch/item-002/item.json
+!/examples/demo-batch/item-002/demo-jacket.png
 !/docs/
 !/docs/demo-preview.png

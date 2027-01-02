@@ -1,0 +1,31 @@
+{
+  "id": "demo-002",
+  "fields": {
+    "category": "Kobiety > Odzież wierzchnia > Kurtki przejściowe",
+    "condition": "very_good",
+    "brand": "Marka Syntetyczna",
+    "size": "M / 38 (z metki)",
+    "color": "oliwkowy",
+    "material": "100% bawełna (z metki)"
+  },
+  "listing": {
+    "title": "Przykład: kurtka przejściowa bawełniana oliwkowa M",
+    "description": "Fikcyjna karta demonstracyjna — wyłącznie przykład struktury ogłoszenia na Vinted PL (nie jest ofertą sprzedaży).\n\nStan bardzo dobry; przykładowy opis drobnych śladów użytkowania przy mankietach widocznych na zdjęciu detalu.\nSkład z metki: 100% bawełna.\n\nWymiary mierzone na płasko (syntetyczne):\n- szerokość pod pachami: 52 cm\n- długość całkowita: 64 cm\n- długość rękawa od ramienia: 61 cm",
+    "title_owner": "Example: synthetic olive cotton transitional jacket M",
+    "description_owner": "Optional owner translation (synthetic demo card marked ready for manual review)."
+  },
+  "price_pln": 85,
+  "minimum_pln": 65,
+  "cost_pln": null,
+  "profit_pln": null,
+  "research": {
+    "rationale": "Fikcyjny przykład wyceny w PLN (bez prawdziwych linków ani rzekomych cen sprzedaży).",
+    "links": []
+  },
+  "photos": [
+    "demo-jacket.png"
+  ],
+  "shipping": "Średnia paczka — sprawdź aktualne wymiary i wagę zapakowanej paczki w Vinted przed wystawieniem.",
+  "questions": [],
+  "revision": 1
+}

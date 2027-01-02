@@ -7,7 +7,7 @@
   },
   "listing": {
     "title": "Przykład: kombinezon dziecięcy 62–68",
-    "description": "Fikcyjna karta demonstracyjna, nie jest ofertą sprzedaży. Grafika syntetyczna, nie zdjęcie produktu."
+    "description": "Fikcyjna karta demonstracyjna (nie jest ofertą sprzedaży).\nGrafika syntetyczna — nie jest zdjęciem prawdziwego produktu.\nPrzykład karty wymagającej uzupełnienia brakujących informacji przed ręczną publikacją."
   },
   "price_pln": 45,
   "minimum_pln": null,
@@ -20,9 +20,9 @@
   "photos": [
     "demo.png"
   ],
-  "shipping": "Sprawdź wymiary zapakowanej paczki.",
+  "shipping": "Sprawdź wymiary zapakowanej paczki (np. Mała paczka — zweryfikuj limity w aplikacji Vinted).",
   "questions": [
-    "Potwierdź stan i rzeczywisty rozmiar."
+    "Potwierdź rzeczywisty stan, skład z metki i ewentualne ślady użytkowania."
   ],
   "revision": 1
 }
